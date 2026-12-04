@@ -1,0 +1,27 @@
+{
+  "name": "Guía de Ingreso de Detenido / Arrestado - BICRIM San Javier",
+  "short_name": "Guía Ingreso",
+  "description": "Formulario digital oficial de Guía de Ingreso de Detenido / Arrestado - Brigada de Investigación Criminal San Javier (PDI Chile), con historial local y envío en PDF por WhatsApp.",
+  "lang": "es-CL",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1f3a",
+  "theme_color": "#0b1f3a",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
