@@ -567,14 +567,13 @@
 
     const now = new Date();
     const dia = d.fechaDia ? pad2(d.fechaDia) : pad2(now.getDate());
-    const mesLower = cleanVal(d.fechaMes)
-      ? cleanVal(d.fechaMes).toLocaleLowerCase('es-CL')
-      : MONTHS_ES[now.getMonth()].toLocaleLowerCase('es-CL');
+    const mesRaw = cleanVal(d.fechaMes) || MONTHS_ES[now.getMonth()];
+    const mesCap = mesRaw.charAt(0).toLocaleUpperCase('es-CL') + mesRaw.slice(1).toLocaleLowerCase('es-CL');
     const anio = cleanVal(d.fechaAnio) || String(now.getFullYear());
     const plus10 = addMinutesToTime(d.horaHH, d.horaMM, 10);
 
     if (actaEl.dia) actaEl.dia.textContent = dia;
-    if (actaEl.mes) actaEl.mes.textContent = mesLower;
+    if (actaEl.mes) actaEl.mes.textContent = mesCap;
     if (actaEl.anio) actaEl.anio.textContent = anio;
     if (actaEl.hora) actaEl.hora.textContent = plus10.hh;
     if (actaEl.min) actaEl.min.textContent = plus10.mm;
